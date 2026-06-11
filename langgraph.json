@@ -1,7 +1,7 @@
 {
   "dependencies": ["."],
   "graphs": {
-    "atlas": "./agent/atlas_agent.ts:graph"
+    "atlas-assistant-ui": "./agent/atlas_agent.ts:graph"
   },
   "env": ".env.local"
 }

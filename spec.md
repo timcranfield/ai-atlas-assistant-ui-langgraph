@@ -1,8 +1,10 @@
-# Atlas Chat App — Design Spec
+# Atlas Chat App — Design Spec (assistant-ui + LangGraph)
 
 **Date:** 2026-05-23  
 **Status:** Approved  
 **Author:** Tim Cranfield (with Claude)
+
+> **Stack-specific design doc.** Product requirements (persona, functional scope, out-of-scope) live in [`docs/requirements.md`](./docs/requirements.md). This file covers how _this stack_ implements those requirements.
 
 ---
 

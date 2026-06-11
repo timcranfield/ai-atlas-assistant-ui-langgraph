@@ -44,13 +44,13 @@ export function EmailEditor({ threadIdRef, client }: Props) {
   }
 
   return (
-    <div className="flex flex-col h-full p-5 gap-4 bg-gray-50 border-l border-gray-200">
-      <h2 className="text-sm font-semibold text-gray-900 m-0">Email Draft</h2>
+    <div className="flex flex-col h-full p-5 gap-4 bg-[#fafafb] border-l border-[#e9ebef]">
+      <h2 className="text-sm font-semibold text-[#2a2941] m-0" style={{ fontFamily: '"Open Sans", sans-serif' }}>Email Draft</h2>
 
       <div className="flex flex-col gap-1.5">
         <label
           htmlFor="field-subject"
-          className="text-xs font-semibold uppercase tracking-wide text-gray-500"
+          className="text-xs font-semibold uppercase tracking-wide text-[#64748d]"
         >
           Subject line
         </label>
@@ -60,14 +60,14 @@ export function EmailEditor({ threadIdRef, client }: Props) {
           value={draft.subject}
           onChange={(e) => updateField("subject", e.target.value)}
           placeholder="Enter subject line…"
-          className="px-2.5 py-2 border border-gray-300 rounded-md text-sm text-gray-900 bg-white focus:outline-none focus:border-blue-500"
+          className="px-2.5 py-2 border border-[#d2d7df] rounded-md text-sm text-[#2a2941] bg-white focus:outline-none focus:border-[#509cf6]"
         />
       </div>
 
       <div className="flex flex-col gap-1.5">
         <label
           htmlFor="field-preheader"
-          className="text-xs font-semibold uppercase tracking-wide text-gray-500"
+          className="text-xs font-semibold uppercase tracking-wide text-[#64748d]"
         >
           Preheader
         </label>
@@ -77,14 +77,14 @@ export function EmailEditor({ threadIdRef, client }: Props) {
           value={draft.preheader}
           onChange={(e) => updateField("preheader", e.target.value)}
           placeholder="Enter preheader text…"
-          className="px-2.5 py-2 border border-gray-300 rounded-md text-sm text-gray-900 bg-white focus:outline-none focus:border-blue-500"
+          className="px-2.5 py-2 border border-[#d2d7df] rounded-md text-sm text-[#2a2941] bg-white focus:outline-none focus:border-[#509cf6]"
         />
       </div>
 
       <div className="flex flex-col gap-1.5 flex-1 min-h-0">
         <label
           htmlFor="field-content"
-          className="text-xs font-semibold uppercase tracking-wide text-gray-500"
+          className="text-xs font-semibold uppercase tracking-wide text-[#64748d]"
         >
           Content
         </label>
@@ -93,13 +93,13 @@ export function EmailEditor({ threadIdRef, client }: Props) {
           value={draft.content}
           onChange={(e) => updateField("content", e.target.value)}
           placeholder="Enter email body content…"
-          className="flex-1 px-2.5 py-2 border border-gray-300 rounded-md text-sm text-gray-900 bg-white resize-none focus:outline-none focus:border-blue-500 min-h-[120px]"
+          className="flex-1 px-2.5 py-2 border border-[#d2d7df] rounded-md text-sm text-[#2a2941] bg-white resize-none focus:outline-none focus:border-[#509cf6] min-h-[120px]"
         />
       </div>
 
       <button
         onClick={handleSave}
-        className="flex-shrink-0 px-4 py-2 bg-blue-600 text-white rounded-md text-sm font-semibold cursor-pointer hover:bg-blue-700 border-none"
+        className="flex-shrink-0 px-4 py-2 bg-[#61962b] text-white rounded-md text-sm font-semibold cursor-pointer hover:bg-[#4d7a21] border-none"
       >
         Save draft
       </button>

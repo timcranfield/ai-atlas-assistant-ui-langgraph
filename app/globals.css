@@ -1,1 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');
 @import "tailwindcss";
+
+/* CMDS design tokens */
+:root {
+  --cmds-color-text-primary:    #2a2941;
+  --cmds-color-text-secondary:  #64748d;
+  --cmds-color-text-inactive:   #bcc3ce;
+  --cmds-color-text-error:      #ad0201;
+  --cmds-color-bg:              #ffffff;
+  --cmds-color-bg-light:        #f5f6f8;
+  --cmds-color-bg-sidebar:      #fafafb;
+  --cmds-color-border:          #d2d7df;
+  --cmds-color-border-light:    #e9ebef;
+  --cmds-color-focus:           #509cf6;
+  --cmds-button-primary-bg:     #61962b;
+  --cmds-button-primary-text:   #ffffff;
+  --cmds-color-link:            #1a6ee4;
+  --cmds-radius-sm:             3px;
+  --cmds-radius:                6px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--cmds-color-text-primary);
+  -webkit-font-smoothing: antialiased;
+}

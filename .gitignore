@@ -4,6 +4,9 @@
 .pnp.js
 .yarn/install-state.gz
 
+.nwave/
+.vscode/
+
 # testing
 /coverage
 
@@ -33,3 +36,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# LangGraph API
+.langgraph_api
